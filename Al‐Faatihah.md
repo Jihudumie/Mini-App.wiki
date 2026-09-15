@@ -1,17 +1,17 @@
-001-Al-Faatihah: Utangulizi Wa Suwrah
+# 001-Al-Faatihah: Utangulizi Wa Suwrah
 
 
-Imeteremka: Makkah kwa itifaki ya ‘Ulamaa.
+# Imeteremka: Makkah kwa itifaki ya ‘Ulamaa.
 
 Idadi Ya Aayah: 7
 
-Jina La Suwrah: Al-Faatihah:
+# Jina La Suwrah: Al-Faatihah:
 
 Suwrah imeitwa Al-Faatihah (Ufunguo), na yanayodalilisha ni kutajwa kwake katika Hadiyth zilizonukuliwa katika Fadhila za Suwrah. Na Suwrah imeitwa Al-Faatihah (Ufunguo), kutokana na Suwrah kuwa ya mwanzo katika Mswahafu.
 
 Majina Yake Mengineyo: (i) Ummul-Qur-aan (Mama wa Qur-aan) (ii) AlhamduliLlaah (Himdi Anastahiki Allaah) (iii) Asw-Swalaah (Swalaah, duaa) (iv) Ash-Shifaa (shifaa, poza, tiba) (v) Ar-Ruqyah (kinga) (vi) Sab‘ul-Mathaaniy (Aayah saba zinazokaririwa na kusomwa) (vii) Al-Qur-aan Al-‘Adhwiym (Qur-aan Adhimu) (viii) Ummul-Kitaab (Mama wa Kitabu).
 
-Miongoni Mwa Makusudio Ya Suwrah:
+# Miongoni Mwa Makusudio Ya Suwrah:
 
 1-Kuthibitisha kuwa wanaadam wote ni waja wa Allaah (سبحانه وتعالى) [Al-Mukhtaswar Fiy Tafsiyr Al-Qur-aan Al-Kariym]
 
@@ -41,7 +41,7 @@ Fadhila Za Suwrah:
 
 عَنْ أَبِي سَعِيدِ بْنِ الْمُعَلَّى رضى الله عنه ـ قَالَ كُنْتُ أُصَلِّي فَمَرَّ بِي رَسُولُ اللَّهِ صلى الله عليه وسلم فَدَعَانِي فَلَمْ آتِهِ حَتَّى صَلَّيْتُ، ثُمَّ أَتَيْتُهُ فَقَالَ ‏"‏ مَا مَنَعَكَ أَنْ تَأْتِيَ أَلَمْ يَقُلِ اللَّهُ ‏ ‏يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ‏ - ‏ ثُمَّ قَالَ: لأُعَلِّمَنَّكَ أَعْظَمَ سُورَةٍ فِي الْقُرْآنِ قَبْلَ أَنْ أَخْرُجَ ‏"‏‏.‏ فَذَهَبَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِيَخْرُجَ فَذَكَرْتُ لَهُ‏.‏ وَقَالَ مُعَاذٌ حَدَّثَنَا شُعْبَةُ، عَنْ خُبَيْبٍ، سَمِعَ حَفْصًا، سَمِعَ أَبَا سَعِيدٍ، رَجُلاً مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم بِهَذَا، وَقَالَ هِيَ ‏{‏الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ‏}‏ السَّبْعُ الْمَثَانِي‏.‏
 
-Amesimulia Abuu Sa’iyd bin Al-Mu’allaa (رضي الله عنه) : Nilikuwa nikiswali, Rasuli wa Allaah (صلى الله عليه وآله وسلم) akaniita nikawa sikumuitikia mpaka nilipomaliza kuswali. Kisha nikamwendea akaniambia: “Kimekuzuia nini usinijie?”  Nikasema:  Ee Rasuli wa Allaah, nilikuwa naswali. Akasema: “Kwani Allaah Hakusema:
+```Amesimulia Abuu Sa’iyd bin Al-Mu’allaa (رضي الله عنه) : Nilikuwa nikiswali, Rasuli wa Allaah (صلى الله عليه وآله وسلم) akaniita nikawa sikumuitikia mpaka nilipomaliza kuswali. Kisha nikamwendea akaniambia: “Kimekuzuia nini usinijie?”  Nikasema:  Ee Rasuli wa Allaah, nilikuwa naswali. Akasema: “Kwani Allaah Hakusema:```
 
  يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّـهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ لِمَا يُحْيِيكُمْ ۖ  
 
@@ -51,7 +51,7 @@ Kisha akasema: “Nitakufundisha Suwrah Tukufu kabisa katika Qur-aan kabla hujat
 
 الْحَمْدُ لِلَّـهِ رَبِّ الْعَالَمِينَ ﴿٢﴾
 
-“AlhamduliLLaah (Himdi Anastahiki) Allaah Rabb wa walimwengu.”
+**“AlhamduliLLaah (Himdi Anastahiki) Allaah Rabb wa walimwengu.”**
 
 Hizo ni (Aayaat) Saba zinazokaririwa (kusomwa) na Qur-aan Adhimu niliyopewa.” [Al-Hijr (15:87) ameipokea Al-Bukhaariy]
 
