@@ -1,6 +1,6 @@
 # 001-Al-Faatihah: Utangulizi Wa Suwrah
 
-
+[Muslimu](http://Telegra.ph/muslim-01-01)
 # Imeteremka: Makkah kwa itifaki ya ‘Ulamaa.
 
 Idadi Ya Aayah: 7
